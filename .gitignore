@@ -1,0 +1,6 @@
+*.csproj.user
+*.csproj
+bin/
+obj/
+.vs/
+*.csproj.user
