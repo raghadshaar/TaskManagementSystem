@@ -1,4 +1,4 @@
-﻿namespace Domain
+﻿namespace TaskManagementSystem.Domain
 {
     public class Class1
     {
